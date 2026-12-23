@@ -1,4 +1,0 @@
-ticket_id,email,phone,status,issue,created_at
-T-501,rahul@example.com,,closed,Delivery question,2026-12-19 08:00:00
-T-502,priya@example.com,,open,Payment issue,2026-12-20 08:00:00
-T-503,,9876543212,closed,Return request,2026-12-20 09:00:00
